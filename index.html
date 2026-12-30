@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ATP: you write it, ATP types it</title>
+<link rel="icon" href="./icon.svg" type="image/svg+xml">
+<meta name="description" content="ATP is a desktop app that types your saved text into any window. Mac, Windows and Linux.">
+<meta name="theme-color" content="#000000">
+<link rel="preload" href="./archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="./site.css">
+</head>
+<body>
+<canvas id="scene" aria-hidden="true"></canvas>
+<a class="skip" href="#main">Skip to content</a>
+<div class="demo">Demo of the ATP website. Accounts, keys and payments here are samples. Nothing is sent, saved or charged.</div>
+<header class="bar">
+  <a class="mark" href="/" aria-label="ATP home"><img src="./logo.svg" alt="" width="87" height="34"></a>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav id="menu" aria-label="Main">
+    <a href="/features">Features</a><a href="/pricing">Pricing</a><a href="/guides">Guides</a><a href="/download">Download</a><a href="/login" data-account>Sign in</a>
+  </nav>
+</header>
+<main id="main"></main>
+<footer class="foot"><span>ATP, Auto Typing Pro</span><div><a href="/free-key">Free key</a><a href="/support">Support</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a></div></footer>
+<script type="module" src="./router.js"></script>
+</body>
+</html>

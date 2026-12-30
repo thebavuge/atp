@@ -1,0 +1,6 @@
+<!DOCTYPE html><html lang="en"><meta charset="UTF-8"><title>ATP</title><body><p><a href="/">Go to the ATP home page</a></p>
+<script>
+var parts = location.pathname.split('/').filter(Boolean);
+var base = '/' + (parts.length > 1 ? parts[0] + '/' : ''), page = parts[parts.length - 1] || '';
+location.replace(base + '#view-' + page.replace('.html', ''));
+</script></body></html>
